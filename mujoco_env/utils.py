@@ -1,5 +1,5 @@
 import os
-os.environ['DISPLAY'] = ':1'
+# os.environ['DISPLAY'] = ':1'
 import pyautogui
 import sys
 import time
